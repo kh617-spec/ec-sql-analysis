@@ -24,6 +24,8 @@ ECサイト公開データをSQLiteで分析し、Power BIで可視化したプ�
 - SQL (SQLite)
 - Power BI
 - DAX
+- Data Visualization
+- KPI Analysis
 
 ---
 
@@ -35,7 +37,7 @@ ECサイト公開データをSQLiteで分析し、Power BIで可視化したプ�
 
 ## 📂 SQL
 
-主要なSQLは `queries.sql` にまとめています。
+主要なSQLは [queries.sql](queries.sql)にまとめています。
 
 ---
 
